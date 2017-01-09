@@ -28,3 +28,11 @@ https://github.com/reactjs/redux/tree/master/examples/real-world/src
 ## 区別するメリット
 
 状態を持たず、actionやstoreに依存しないコンポーネントを、それ以外から分離することで再利用性が高まる。
+
+## Container Component の実装
+
+react-redux の connectメソッドを使う。
+
+* mapStateToProps(state, ownProps): store state を props に変換する関数
+* 
+
